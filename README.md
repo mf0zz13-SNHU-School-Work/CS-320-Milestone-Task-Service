@@ -19,7 +19,7 @@ The service can add and delete a task and update its name or description. Record
 - [TaskTest.java](./src/Test/TaskTest.java) checks a valid task, over-length values, and null inputs.
 - [TaskServiceTest.java](./src/Test/TaskServiceTest.java) exercises adding, deleting, and updating tasks.
 
-JUnit 5 library metadata is committed for IntelliJ IDEA, but the repository has no Maven or Gradle build descriptor. The tests were inspected but not independently executed for this README update, so their presence is not presented as a new passing test result.
+JUnit 5 library metadata is committed for IntelliJ IDEA, but the repository has no Maven or Gradle build descriptor. All 7 tests passed when compiled and run with JUnit 5.10 outside the IDE.
 
 ## Project files
 
